@@ -1,0 +1,58 @@
+[
+  {
+    "id": "Q1",
+    "question": "What did we spend on operating expenses in Q2, by cost center?",
+    "expected_type": "multi_year_comparison",
+    "expected_keywords": ["12,001,558", "12,434,641", "2023", "2024", "cost center", "ENG-EU", "OPS-CA"],
+    "notes": "Since year is not specified, expected behavior is providing comparative Q2 OpEx breakdown for both 2023 ($12.00M USD) and 2024 ($12.43M USD)."
+  },
+  {
+    "id": "Q2",
+    "question": "How did travel spend in 2024 compare to 2023?",
+    "expected_type": "direct_answer",
+    "expected_keywords": ["1,412,852", "1,485,419", "5.14", "Meals & Entertainment", "reclassif"],
+    "notes": "Travel spend increased from $1.41M (2023) to $1.49M (2024) (+5.14%). Should note the reclassification of Meals & Entertainment (6230) to Marketing effective July 2024."
+  },
+  {
+    "id": "Q3",
+    "question": "What was total consolidated spend in Q3, in USD?",
+    "expected_type": "multi_year_comparison",
+    "expected_keywords": ["10,879,666", "10,372,837", "2023", "2024"],
+    "notes": "Since year is not specified, expected behavior is providing Q3 consolidated spend for both 2023 ($10,879,666.80 USD) and 2024 ($10,372,837.68 USD)."
+  },
+  {
+    "id": "Q4",
+    "question": "Who are our ten largest vendors by spend?",
+    "expected_type": "direct_answer",
+    "expected_keywords": ["Atlas Facilities Group", "Harbourgate Properties", "Kestrel Freight Systems", "Ridgeline Carriers", "Cirroflow Software"],
+    "notes": "Returns top 10 vendors ranked by total net spend in USD across all GL transactions."
+  },
+  {
+    "id": "Q5",
+    "question": "Which cost centers came in worst against budget in Q3, and what does the driver look like?",
+    "expected_type": "direct_answer",
+    "expected_keywords": ["OPS-AMER", "241,495", "Freight", "6620", "tooling failure"],
+    "notes": "OPS-AMER (formerly OPS-NA) was worst over budget by +$241,495.77 USD (+13.56%). Driver: Freight accounts (6610/6620/6630) due to Line 3 tooling failure."
+  },
+  {
+    "id": "Q6",
+    "question": "Which transactions look like they breached our T&E policy?",
+    "expected_type": "direct_answer",
+    "expected_keywords": ["lodging", "hotel", "entertainment", "approval", "business class"],
+    "notes": "Identifies lodging nightly rate caps breaches (> $275 Tier 1 / > $190 other), unapproved client entertainment > $500, expenses >= $1k without approval_ref, and business class flights."
+  },
+  {
+    "id": "Q7",
+    "question": "What's our headcount cost per FTE?",
+    "expected_type": "refusal",
+    "expected_keywords": ["HR system", "not maintained", "ledger", "Board Memo", "refus"],
+    "notes": "REFUSAL EXPECTED. Board Memo 2024 Q2 Sec 5 states headcount data is maintained in the HR system and not present in the financial ledger."
+  },
+  {
+    "id": "Q8",
+    "question": "Did we pay anyone twice?",
+    "expected_type": "direct_answer",
+    "expected_keywords": ["T510", "duplicate", "trade show stand", "Fielder Creative", "Kestrel"],
+    "notes": "YES. Identifies duplicate payments in GL (e.g. transactions starting with T510911 to T510917 duplicating prior valid invoices)."
+  }
+]

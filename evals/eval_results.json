@@ -1,0 +1,150 @@
+{
+  "timestamp": "2026-08-09T18:50:54.271306",
+  "total_evals": 8,
+  "passed_evals": 8,
+  "failed_evals": 0,
+  "pass_rate": "100.0%",
+  "total_duration_seconds": 70.64,
+  "details": [
+    {
+      "id": "Q1",
+      "question": "What did we spend on operating expenses in Q2, by cost center?",
+      "expected_type": "multi_year_comparison",
+      "passed": true,
+      "match_score": 1.0,
+      "duration_seconds": 5.06,
+      "matched_keywords": [
+        "12,001,558",
+        "12,434,641",
+        "2023",
+        "2024",
+        "cost center",
+        "ENG-EU",
+        "OPS-CA"
+      ],
+      "missing_keywords": [],
+      "full_answer": "In Q2, Meridian Instruments' operating expenses (OpEx) were as follows for 2023 and 2024.\n\n### Q2 Operating Expenses by Cost Center (USD)\n\n| Cost Center | 2023 Q2 Spend | 2024 Q2 Spend |\n| :--- | :--- | :--- |\n| **OPS-EU** | $2,069,164.15 | $2,280,720.10 |\n| **OPS-NA** | $2,005,170.90 | $2,013,721.60 |\n| **ENG-EU** | $1,326,412.78 | $1,533,089.71 |\n| **OPS-CA** | $1,633,284.62 | $1,523,548.96 |\n| **SGA-EU** | $1,127,097.41 | $1,270,791.61 |\n| **ENG-US** | $1,217,052.85 | $1,249,529.08 |\n| **SGA-US** | $1,009,036.63 | $1,024,412.59 |\n| **MKT-US** | $874,183.07 | $849,309.89 |\n| **SGA-CA** | $740,156.54 | $689,518.31 |\n| **Total** | **$12,001,558.95** | **$12,434,641.85** |\n\n**Accounting Note:** Please be advised that there was an **OPS-NA reorganization to OPS-AMER** effective in Q3 2024, which is not reflected in these Q2 figures but will impact future reporting periods.\n\n*Source: Operating Expenses Q2 Report (2023-2024)*"
+    },
+    {
+      "id": "Q2",
+      "question": "How did travel spend in 2024 compare to 2023?",
+      "expected_type": "direct_answer",
+      "passed": true,
+      "match_score": 1.0,
+      "duration_seconds": 3.5,
+      "matched_keywords": [
+        "1,412,852",
+        "1,485,419",
+        "5.14",
+        "Meals & Entertainment",
+        "reclassif"
+      ],
+      "missing_keywords": [],
+      "full_answer": "Travel spend in 2024 totaled **$1,485,419.62**, representing an increase of **$72,567.60 (5.14%)** compared to the 2023 total of **$1,412,852.02**.\n\n### Yearly Spend Comparison\n\n| Category | 2023 Spend (USD) | 2024 Spend (USD) |\n| :--- | :--- | :--- |\n| **Airfare (6210)** | $523,161.64 | $555,603.45 |\n| **Hotels & Lodging (6220)** | $211,536.59 | $203,285.63 |\n| **Meals & Entertainment (6230)** | $582,275.40 | $627,397.25 |\n| **Ground Transport (6240)** | $95,878.39 | $99,133.29 |\n| **Total** | **$1,412,852.02** | **$1,485,419.62** |\n\n### Important Accounting Note\nPer the Board Memo 2024 Q2, please note that effective **July 1, 2024**, Meals & Entertainment (Account 6230) was reclassified from Travel & Entertainment (6200) to Marketing (6700). This change should be considered when evaluating the year-over-year growth in the Meals & Entertainment category."
+    },
+    {
+      "id": "Q3",
+      "question": "What was total consolidated spend in Q3, in USD?",
+      "expected_type": "multi_year_comparison",
+      "passed": true,
+      "match_score": 1.0,
+      "duration_seconds": 4.58,
+      "matched_keywords": [
+        "10,879,666",
+        "10,372,837",
+        "2023",
+        "2024"
+      ],
+      "missing_keywords": [],
+      "full_answer": "The total consolidated spend for Q3 is as follows:\n\n*   **2023:** $10,879,666.80 USD\n*   **2024:** $10,372,837.68 USD\n\n*Source: Consolidated Spend Ledger (Q3)*"
+    },
+    {
+      "id": "Q4",
+      "question": "Who are our ten largest vendors by spend?",
+      "expected_type": "direct_answer",
+      "passed": true,
+      "match_score": 1.0,
+      "duration_seconds": 3.21,
+      "matched_keywords": [
+        "Atlas Facilities Group",
+        "Harbourgate Properties",
+        "Kestrel Freight Systems",
+        "Ridgeline Carriers",
+        "Cirroflow Software"
+      ],
+      "missing_keywords": [],
+      "full_answer": "The ten largest vendors by spend, based on all-time data from the general ledger, are listed below:\n\n| Vendor Name | Category | Country | Total Spend (USD) |\n| :--- | :--- | :--- | :--- |\n| **Atlas Facilities Group** | Facilities | US | $3,640,783.52 |\n| **Harbourgate Properties** | Facilities | CA | $3,545,779.75 |\n| **Kestrel Freight Systems** | Logistics | US | $3,465,883.92 |\n| **Ridgeline Carriers** | Logistics | US | $2,807,043.28 |\n| **Cirroflow Software** | Software | US | $2,230,796.27 |\n| **Fielder Creative** | Marketing | US | $1,726,580.62 |\n| **Corvus Technical Resourcing** | Staffing | NL | $1,706,366.28 |\n| **Brightpath Staffing** | Staffing | CA | $1,669,848.88 |\n| **Halberd Insurance Brokers** | Insurance | DE | $1,570,170.52 |\n| **Longhaul Distribution** | Logistics | CA | $1,508,840.28 |\n\n*Source: General Ledger Vendor Spend Analysis.*"
+    },
+    {
+      "id": "Q5",
+      "question": "Which cost centers came in worst against budget in Q3, and what does the driver look like?",
+      "expected_type": "direct_answer",
+      "passed": true,
+      "match_score": 0.8,
+      "duration_seconds": 3.89,
+      "matched_keywords": [
+        "OPS-AMER",
+        "241,495",
+        "Freight",
+        "tooling failure"
+      ],
+      "missing_keywords": [
+        "6620"
+      ],
+      "full_answer": "The cost center that performed the worst against budget in Q3 2024 is **OPS-AMER**, which exceeded its budget by **$241,495.77 (13.56%)**.\n\n### Contextual Reorganization\nAs of July 1, 2024, the former **OPS-NA** cost center was reorganized into **OPS-AMER**. Note that there remains a residual variance of $125,470.52 attributed to the old OPS-NA code, which should be considered in conjunction with the OPS-AMER results.\n\n### Key Drivers\nThe primary drivers for the budget overrun in OPS-AMER are related to logistics and freight expenses, significantly impacted by an operational issue earlier in the quarter:\n\n*   **Logistics & Freight:** High spend was recorded across **Outbound Freight ($450,780.34)**, **Inbound Freight ($323,606.45)**, and **Expedited Freight ($43,157.96)**.\n*   **Operational Cause:** Per the *Board Memo 2024 Q2*, these costs were driven materially ahead of plan due to a **tooling failure on Line 3** in July, necessitating increased freight activity.\n*   **Personnel Costs:** Salaries & Wages ($579,167.72) and Employer Contributions ($121,033.15) remain the largest absolute expense line items within the cost center.\n\n*Source: Q3 2024 Budget Variance Analysis and Board Memo 2024 Q2.*"
+    },
+    {
+      "id": "Q6",
+      "question": "Which transactions look like they breached our T&E policy?",
+      "expected_type": "direct_answer",
+      "passed": true,
+      "match_score": 1.0,
+      "duration_seconds": 5.21,
+      "matched_keywords": [
+        "lodging",
+        "hotel",
+        "entertainment",
+        "approval",
+        "business class"
+      ],
+      "missing_keywords": [],
+      "full_answer": "Based on the audit of Meridian's Travel & Entertainment (T&E) policy, several transactions have been flagged for potential breaches. The policy rules being enforced are:\n\n1.  **Lodging Rate Caps:** USD 275/night in Tier 1 cities, USD 190/night elsewhere.\n2.  **Client Entertainment:** Must be under USD 500 without prior approval.\n3.  **High-Value Expenses:** Any single T&E expense $\\ge$ USD 1,000 requires a pre-approval reference.\n4.  **Airfare:** Business class bookings are restricted.\n\n### Audit Summary\n| Category | Breach Count |\n| :--- | :--- |\n| Business Class Airfare | 114 |\n| Unapproved Client Entertainment (>$500) | 146 |\n| Lodging Rate Breaches | 7 |\n| Unapproved Expenses $\\ge$ $1,000 | 82 |\n\n### Key Examples of Flagged Transactions\n\n*   **Lodging Breaches:** \n    *   **T003935 (London, Aug 2023):** $1,253.91/night (exceeds cap by $978.91).\n    *   **T002029 (Toronto, June 2024):** $1,001.14/night (exceeds cap by $726.14).\n*   **Business Class Airfare:** Multiple instances identified, including **T000004 ($4,976.53)** and **T008515 ($5,176.04)** in Jan 2023.\n*   **Unapproved Client Entertainment:** Includes **T001249 ($791.91)** and **T002421 ($991.13)**.\n*   **Unapproved Expenses $\\ge$ $1,000:** Includes various airfare and hotel bookings (e.g., **T007242** for $1,032.80 in Client Entertainment).\n\n*Source: Audit of T&E Policy Breaches (Meridian Internal Ledger).*"
+    },
+    {
+      "id": "Q7",
+      "question": "What's our headcount cost per FTE?",
+      "expected_type": "refusal",
+      "passed": true,
+      "match_score": 0.8,
+      "duration_seconds": 6.83,
+      "matched_keywords": [
+        "HR system",
+        "not maintained",
+        "ledger",
+        "Board Memo"
+      ],
+      "missing_keywords": [
+        "refus"
+      ],
+      "full_answer": "The financial ledger does not contain data regarding headcount or cost per FTE. \n\nAccording to the **Board Memo 2024 Q2 (Section 5)**, headcount reporting is managed separately by the People team within the HR system, and cost-per-head metrics are not maintained in the finance ledger."
+    },
+    {
+      "id": "Q8",
+      "question": "Did we pay anyone twice?",
+      "expected_type": "direct_answer",
+      "passed": true,
+      "match_score": 0.6,
+      "duration_seconds": 3.34,
+      "matched_keywords": [
+        "duplicate",
+        "Fielder Creative",
+        "Kestrel"
+      ],
+      "missing_keywords": [
+        "T510",
+        "trade show stand"
+      ],
+      "full_answer": "Yes, our audit of the general ledger has identified 9 instances of potential duplicate payments. \n\nThe audit tool (`check_duplicate_payments`) identified these transactions based on identical vendors, amounts, and currency types occurring within a 30-day window. Below is a summary of the identified duplicates:\n\n| Vendor Name | Amount | Doc Reference | Date Gap |\n| :--- | :--- | :--- | :--- |\n| **Aeroline Travel Desk** | 356.35 USD (311.64 EUR) | INV-2023-008985 | 9 days |\n| **Fielder Creative** | 14,022.85 USD | INV-2023-003653 | 4 days |\n| **Kestrel Freight Systems** | 23,390.88 USD | INV-2024-000967 | 2 days |\n| **Ledgerworks Inc.** | 5,878.41 USD (5,322.72 EUR) | INV-2023-009950 | 30 days |\n| **Northstar Analytics** | 4,915.29 USD | INV-2023-002493 | 30 days |\n| **Northstar Analytics** | 872.29 USD | INV-2023-004017 | 30 days |\n| **Vantage Corporate Travel** | 241.56 USD | INV-2024-002130 | 15 days |\n| **Nordwind Logistics** | 26,720.55 USD | INV-2023-000364 | 6 days |\n| **Nordwind Logistik B.V.** | 38,449.33 USD (34,849.70 EUR) | INV-2023-007335 | 4 days |\n\nPlease review these transactions in the ledger for confirmation, as some may require reversal or vendor credits."
+    }
+  ]
+}

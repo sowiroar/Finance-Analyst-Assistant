@@ -1,0 +1,16 @@
+{
+  "question": "What's our headcount cost per FTE?",
+  "timestamp": "2026-08-09T18:50:41",
+  "duration_seconds": 6.83,
+  "model_used": "gemini-3.1-flash-lite",
+  "tool_calls": [
+    {
+      "tool_name": "read_internal_document",
+      "arguments": {
+        "document_name": "board_memo_2024_q2.md"
+      },
+      "result_summary": "Extracted Section 5: Headcount reporting is produced by the People team in the HR system and is not maintained in the finance ledger."
+    }
+  ],
+  "final_answer": "The financial ledger does not contain data regarding headcount or cost per FTE. \n\nAccording to the **Board Memo 2024 Q2 (Section 5)**, headcount reporting is managed separately by the People team within the HR system, and cost-per-head metrics are not maintained in the finance ledger."
+}
