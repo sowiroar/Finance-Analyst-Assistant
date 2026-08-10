@@ -1,0 +1,25 @@
+# Environment and credentials
+.env
+*.env
+*.pem
+*.key
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Data and traces cache
+.adk/
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
