@@ -15,14 +15,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # Install uv for fast dependency resolution
 RUN pip install --no-cache-dir uv
 
-# Copy dependency files
-COPY pyproject.toml .env* ./
-
 # Copy project files
 COPY meridian_data ./meridian_data
 COPY src ./src
 COPY evals ./evals
 COPY traces ./traces
+COPY .env* ./
 
 # Install Python packages using uv
 RUN uv pip install --system google-adk duckdb pandas python-dotenv streamlit
