@@ -8,12 +8,14 @@ WORKDIR /app
 
 # Install system dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential \
     curl \
     && rm -rf /var/lib/apt-get/lists/*
 
 # Install uv for fast dependency resolution
 RUN pip install --no-cache-dir uv
+
+# Install Python packages using uv BEFORE copying code to leverage Docker cache
+RUN uv pip install --system google-adk duckdb pandas python-dotenv streamlit
 
 # Copy project files
 COPY meridian_data ./meridian_data
@@ -21,9 +23,6 @@ COPY src ./src
 COPY evals ./evals
 COPY traces ./traces
 COPY .env* ./
-
-# Install Python packages using uv
-RUN uv pip install --system google-adk duckdb pandas python-dotenv streamlit
 
 # Expose Streamlit port
 EXPOSE 8501
